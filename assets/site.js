@@ -100,7 +100,7 @@
     "mbta-repo": { t: "RyanSingh0/mbta-community-detection", d: "MBTA GTFS Spring 2025. 125 stations, 127 segments, 3 independent cycles, 110 articulation points. Closing Copley severs 56.1% of station pairs.", u: "https://github.com/RyanSingh0/mbta-community-detection" },
     "judge-pilot": { t: "JudgeGuard real-model pilot", d: "Local Qwen3-4B on 100 SQuAD-derived pairs from 28 articles: 96 correct rankings; article-cluster bootstrap 95% interval 92.45–99.03%. Raw responses published.", u: "https://github.com/RyanSingh0/judgeguard/blob/main/results/pilot_live.json" },
     "judge-lat": { t: "JudgeGuard latency findings", d: "Guard path measured against a 150 ms p99 budget, with a concurrency sweep showing where the budget holds.", u: "https://github.com/RyanSingh0/judgeguard/blob/main/docs/findings.md" },
-    "commod": { t: "Meena & Pinsky, under review at Commodities (MDPI)", d: "15 Bloomberg commodity total-return futures (Jan 2008 – Sep 2026) and 6 Invesco DB commodity ETFs (2008–2025). ETF monthly winners $100 → $337 vs $121 equal weight and $86 DBC; futures semiannual median $170 vs $113–126 equal weight and $103 BCOM." },
+    "commod": { t: "Meena & Pinsky, accepted at Commodities (MDPI)", d: "15 Bloomberg commodity total-return futures (Jan 2008 – Sep 2026) and 6 Invesco DB commodity ETFs (2008–2025). ETF monthly winners $100 → $337 vs $121 equal weight and $86 DBC; futures semiannual median $170 vs $113–126 equal weight and $103 BCOM." },
     "risk-repo": { t: "RyanSingh0/multi-asset-risk-engine", d: "Dec 2010 – Dec 2025. One-month (21-day) 99% ES: 11.1% by block bootstrap vs 7.4% by Gaussian Monte Carlo. Bank-style backtest Nov 2014 – Dec 2025, 2,796 days, 8 models.", u: "https://github.com/RyanSingh0/multi-asset-risk-engine" },
     "retail": { t: "RyanSingh0/RetailPulse", d: "Olist public dataset. 98,199 valid orders, R$15.74M GMV, 94,983 customers. On-time 4.29 stars vs 2.57 late.", u: "https://github.com/RyanSingh0/RetailPulse" },
     "medai": { t: "RyanSingh0/medai-amyloid", d: "BU MedAI Hackathon, Spring 2026. Validation n = 500: MAE 7.31 CL, Pearson r 0.968.", u: "https://github.com/RyanSingh0/medai-amyloid" },
@@ -178,7 +178,7 @@
     quant: {
       name: "a quant, risk or model-validation role",
       order: ["s-dxy", "s-commod", "s-risk", "s-svc", "s-readmit", "s-wiki", "s-mbta", "s-judge", "s-retail", "s-medai", "s-exo"],
-      brief: "Start with the published Risks paper: a 15-year dollar anomaly traced to a bad data feed, and why standard overfitting checks certified it. Then the risk engine (8 VaR models backtested over 2,796 days) and a commodity paper under review. A year trading a funded FX account taught me drawdown limits from the inside.",
+      brief: "Start with the published Risks paper: a 15-year dollar anomaly traced to a bad data feed, and why standard overfitting checks certified it. Then the risk engine (8 VaR models backtested over 2,796 days) and a commodity paper accepted at Commodities (MDPI). A year trading a funded FX account taught me drawdown limits from the inside.",
       links: [["Risks paper (open access)", "https://www.mdpi.com/2227-9091/14/11/247"], ["Backtest Reality Check dashboard", "https://ryansingh0.github.io/backtest-reality-check/"], ["Risk engine code", "https://github.com/RyanSingh0/multi-asset-risk-engine"]]
     },
     de: {
@@ -196,7 +196,7 @@
     research: {
       name: "a research role",
       order: ["s-dxy", "s-wiki", "s-commod", "s-readmit", "s-risk", "s-mbta", "s-svc", "s-judge", "s-medai", "s-exo", "s-retail"],
-      brief: "Five first-author papers, two published this October (Risks and Springer LNICST), one under review at Commodities. My habit is the same in each: declare everything I tried, test against a noise ceiling, and publish code that rebuilds every table with one command.",
+      brief: "Five first-author papers, two published this October (Risks and Springer LNICST), one accepted at Commodities. My habit is the same in each: declare everything I tried, test against a noise ceiling, and publish code that rebuilds every table with one command.",
       links: [["Risks paper", "https://www.mdpi.com/2227-9091/14/11/247"], ["WikiFlow chapter", "https://link.springer.com/chapter/10.1007/978-3-032-42320-7_22"], ["ORCID", "https://orcid.org/0009-0005-6739-8265"]]
     }
   };
